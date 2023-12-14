@@ -1,5 +1,3 @@
-Welcome to the aws-automation-scripts wiki!
-
 ## AWS Systems Manager Automation: 
 [https://docs.aws.amazon.com/systems-manager/latest/userguide/systems-manager-automation.html](https://docs.aws.amazon.com/systems-manager/latest/userguide/systems-manager-automation.html)
 
