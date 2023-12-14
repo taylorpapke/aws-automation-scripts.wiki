@@ -1,4 +1,4 @@
-### Setting up Automation: 
+## Setting up Automation: 
 [https://docs.aws.amazon.com/systems-manager/latest/userguide/automation-setup.html](https://docs.aws.amazon.com/systems-manager/latest/userguide/automation-setup.html)
 
 To set up Automation, a capability of AWS Systems Manager, you must verify user access to the Automation service and situationally configure roles so that the service can perform actions on your resources. We also recommend that you opt in to the adaptive concurrency mode in your Automation preferences. Adaptive concurrency automatically scales your automation quota to meet your needs. For more information, see [Allowing Automation to adapt to your concurrency needs](https://docs.aws.amazon.com/systems-manager/latest/userguide/adaptive-concurrency.html)...
