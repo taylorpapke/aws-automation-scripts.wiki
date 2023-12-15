@@ -25,3 +25,5 @@ To run a simple automation
 9. Choose Execute.
 
 The console displays the status of the automation. If the automation fails to run, see [Troubleshooting Systems Manager Automation](https://docs.aws.amazon.com/systems-manager/latest/userguide/automation-troubleshooting.html).
+
+Watch this [YouTube video tutorial](https://www.youtube.com/watch?v=Seh1RbnF-uE) by Amazon Web Services on how to do this.
